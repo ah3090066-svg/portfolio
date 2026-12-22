@@ -6,7 +6,7 @@
 <title>Abdul Hadi — Designed to Stand Out</title>
 <meta name="claude:search" content="Portfolio website for a graphic designer and video editor. A dark scroll-driven 3D ribbon of project images lands in a grid, followed by a project index, about, services and contact; each project opens its own case page with full-width images, like a Behance gallery.">
 <meta name="description" content="Portfolio of Abdul Hadi, a Karachi-based graphic designer and video editor: packaging, brand identity, billboards and social creatives.">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="modulepreload" href="assets/vendor/three.module.min.js">
 <link rel="preload" as="image" href="assets/avatar.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -282,7 +282,7 @@ a:hover>.cic{color:#ff5a1f;border-color:rgba(255,90,31,.55);background:linear-gr
 .wafab{background:#f4f1ea;color:#0b0b0c}.wafab:hover{background:#ff5a1f;color:#0b0b0c}
 @media (max-width:760px){.clist b{font-size:16px;word-break:normal}}
 </style>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
 </head>
 <body>
 <div id="track">
@@ -505,6 +505,7 @@ const out = t => 1 - (1 - t) ** 3;
 const span = (p, a, b) => clamp((p - a) / (b - a));
 
 /* ---------- renderer ---------- */
+let dirty = true;   // set whenever the 3D scene needs a fresh frame
 const canvas = $('gl');
 const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true});
 renderer.setClearColor(0, 0);
@@ -571,7 +572,7 @@ const cards = WORK.map(([title, file, link], i) => {
     const va = tex.image.width / tex.image.height, ca = CARD_W / CARD_H;
     mat.uniforms.map.value = tex;
     mat.uniforms.cover.value.set(va > ca ? ca / va : 1, va > ca ? 1 : va / ca);
-    mat.uniforms.ready.value = 1;
+    mat.uniforms.ready.value = 1; dirty = true;
   });
   return c;
 });
@@ -581,8 +582,8 @@ const GZ = 8;
 let W = 1, H = 1, asp = 1, cols = 3, rows = 2, tanH = .3153;
 function resize() {
   W = innerWidth; H = innerHeight; asp = W / H;
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(W, H, false);
-  rendererB.setPixelRatio(Math.min(devicePixelRatio, 2)); rendererB.setSize(W, H, false);
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5)); renderer.setSize(W, H, false);
+  rendererB.setPixelRatio(Math.min(devicePixelRatio, 1.5)); rendererB.setSize(W, H, false); dirty = true;
   camera.aspect = asp; camera.fov = asp < 16 / 9 ? Math.atan(.561 / asp) * 360 / Math.PI : FOV; camera.updateProjectionMatrix();
   tanH = Math.tan(camera.fov * Math.PI / 360);
   cols = asp < .9 ? 2 : 3; rows = asp < .9 ? 3 : 2;
@@ -597,7 +598,7 @@ function grid(i) {
 
 /* ---------- scroll ---------- */
 let target = 0, p = 0, frozen = false;
-const readScroll = () => { const t = $('track'); target = clamp(scrollY / (t.offsetHeight - innerHeight) / .92) * .68; };   // the hero now ends once the ribbon has passed (no grid)
+const readScroll = () => { const t = $('track'); frozen = scrollY > t.offsetHeight + 40; target = clamp(scrollY / (t.offsetHeight - innerHeight) / .92) * .68; };   // the hero now ends once the ribbon has passed (no grid)
 addEventListener('scroll', readScroll, {passive:true}); readScroll();
 
 /* ---------- pose ---------- */
@@ -680,11 +681,13 @@ $('stage').addEventListener('pointermove', e => {
 $('stage').addEventListener('click', () => { if (hit) location.href = hit.link; });
 
 /* ---------- loop ---------- */
+// draw only when something moved: no work while the page is still or the hero is off screen
 function loop() {
   if (!frozen) {
+    const was = p;
     p += (target - p) * .09;
     if (Math.abs(target - p) < .00005) p = target;
-    render();
+    if (dirty || p !== was) { render(); dirty = false; }
   }
   requestAnimationFrame(loop);
 }
