@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>All work — Abdul Hadi</title>
+<meta name="description" content="All design projects and videos by Abdul Hadi, graphic designer and video editor in Karachi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0b;--ink:#f4f1ea;--mid:#8d8b86;--line:rgba(244,241,234,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);scroll-behavior:smooth}
+body{font-family:'Inter Tight',system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.mono{font:400 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;padding:22px 32px;background:rgba(10,10,11,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:600;letter-spacing:.09em;text-decoration:none}
+.logo svg{width:22px;height:18px;fill:var(--ink)}
+.back{margin-left:auto;text-decoration:none;color:var(--mid)}
+.back:hover{color:var(--ink)}
+.pill{display:flex;align-items:center;gap:9px;height:32px;padding:0 15px;border:1px solid rgba(244,241,234,.55);border-radius:99px;text-decoration:none;font-size:12px;font-weight:500;letter-spacing:.06em;transition:background .2s,color .2s}
+.pill:hover{background:var(--ink);color:var(--bg)}
+.pill i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.head{max-width:1440px;margin:0 auto;padding:88px 32px 40px}
+.meta{display:flex;justify-content:space-between;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.meta span+span{color:var(--mid)}
+h1{font-weight:400;font-size:clamp(48px,8vw,120px);line-height:.95;letter-spacing:-.055em;margin-top:48px;text-wrap:balance}
+.facts{display:flex;flex-wrap:wrap;gap:48px;margin-top:40px}
+.facts div{display:grid;gap:6px}.facts dt{color:var(--mid)}.facts dd{font-size:18px;letter-spacing:-.01em}
+.next{display:block;max-width:1440px;margin:140px auto 0;padding:0 32px;text-decoration:none}
+.next .row{display:grid;grid-template-columns:1fr minmax(0,420px);gap:40px;align-items:end;padding-top:20px;border-top:1px solid var(--line)}
+.next b{display:block;font-weight:400;font-size:clamp(40px,6vw,96px);line-height:.95;letter-spacing:-.055em;margin-top:24px;transition:color .25s}
+.next:hover b{color:#ff5a1f}
+.next img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.next:hover img{transform:scale(1.02)}
+.foot{max-width:1440px;margin:120px auto 0;padding:20px 32px 32px;display:flex;justify-content:space-between;gap:12px;color:var(--mid);border-top:1px solid var(--line)}
+.foot a{text-decoration:none;color:var(--ink)}
+@media (max-width:809px){.top{padding:16px 18px}.back{display:none}.head{padding:72px 18px 36px}.gallery,.next{padding:0 18px}.gallery{gap:8px}.next{margin-top:96px}.next .row{grid-template-columns:1fr}.foot{margin:80px 18px 0;padding:20px 0 24px;flex-direction:column}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.gallery img{opacity:1;transform:none}}
+
+.tabs{display:flex;gap:10px;margin-top:40px;flex-wrap:wrap}
+.tabs a{text-decoration:none;padding:11px 18px;border:1px solid rgba(244,241,234,.35);border-radius:99px;transition:background .2s,color .2s}
+.tabs a:hover{background:var(--ink);color:var(--bg)}
+.tabs b{font-weight:400;color:var(--mid);margin-left:8px}
+.blk{max-width:1600px;margin:0 auto;padding:40px 32px 0;scroll-margin-top:80px}
+.blk>.meta{margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.vgrid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.tile{display:block;text-decoration:none;color:inherit}
+.tile .im{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#141415}
+.tile img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.04)}
+.tile .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 2px 0}
+.tile .cap b{font-weight:400;font-size:19px;letter-spacing:-.02em;transition:color .2s}
+.tile:hover .cap b{color:#ff5a1f}
+.tile .cap span{color:var(--mid);white-space:nowrap}
+.reel{display:block;width:100%;border:0;padding:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.reel .im{aspect-ratio:9/16}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(10,10,11,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(244,241,234,.35);transition:opacity .3s}
+.play:before{content:"";position:absolute;left:23px;top:18px;border-left:15px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.reel.on .play{opacity:0}.reel:hover .play{opacity:1}
+.lb{position:fixed;inset:0;z-index:99;display:grid;place-items:center;background:rgba(5,5,6,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.lb[hidden]{display:none}
+.lb video{height:min(88vh,900px);max-width:92vw;aspect-ratio:9/16;border-radius:16px;background:#000}
+.lbx{position:absolute;top:18px;right:22px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(244,241,234,.35);background:none;color:var(--ink);font-size:28px;line-height:1;cursor:pointer}
+@media (max-width:809px){.blk{padding:32px 18px 0}.grid{grid-template-columns:1fr 1fr;gap:12px}.tile .cap{flex-direction:column;gap:4px}.tile .cap b{font-size:15px}}
+
+/* ---------- contact: floating WhatsApp + footer links ---------- */
+.wafab{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;align-items:center;gap:10px;height:56px;padding:0 16px 0 14px;border-radius:99px;background:#25D366;color:#06140b;text-decoration:none;font:500 14px 'Inter Tight',system-ui,sans-serif;box-shadow:0 12px 30px rgba(0,0,0,.45);transition:transform .25s,box-shadow .25s}
+.wafab svg{width:28px;height:28px;flex:none}
+.wafab:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(0,0,0,.55)}
+@media (max-width:760px){.wafab{width:56px;padding:0;justify-content:center}.wafab span{display:none}}
+.flinks{display:flex;gap:22px;flex-wrap:wrap}
+.flinks a{color:inherit;text-decoration:none;transition:color .2s}.flinks a:hover{color:var(--ink)}
+.foot{padding-bottom:84px}
+
+/* ---------- contact icons: dark glass tiles, orange on hover ---------- */
+.cic{display:inline-grid;place-items:center;flex:none;width:44px;height:44px;border-radius:13px;color:var(--ink);background:linear-gradient(160deg,#232325,#111112);border:1px solid rgba(244,241,234,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 8px 18px rgba(0,0,0,.45);transition:color .25s,border-color .25s,background .25s,transform .25s}
+.cic svg{width:22px;height:22px}
+a:hover>.cic{color:#ff5a1f;border-color:rgba(255,90,31,.55);background:linear-gradient(160deg,#2a1a14,#120d0b);transform:translateY(-2px) rotate(-4deg)}
+.fic{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;color:var(--mid);border:1px solid rgba(244,241,234,.14);background:#141415;transition:color .2s,border-color .2s}
+.fic svg{width:16px;height:16px}
+.flinks a{display:inline-flex;align-items:center;gap:8px}
+.flinks a:hover .fic{color:#ff5a1f;border-color:rgba(255,90,31,.5)}
+.wafab{background:#f4f1ea;color:#0b0b0c}.wafab:hover{background:#ff5a1f;color:#0b0b0c}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html"><svg viewBox="0 0 22 18" aria-hidden="true"><path d="M11 0l11 18h-6.2L11 9.6 6.2 18H0z"/></svg>ABDUL HADI</a>
+  <a class="back mono" href="index.html">← Home</a>
+  <a class="pill" href="contact.html"><i></i>LET’S TALK</a>
+</header>
+<main>
+  <section class="head">
+    <div class="meta mono"><span>Archive</span><span>2023 — 2026</span></div>
+    <h1>All work</h1>
+    <nav class="tabs mono"><a href="#design">Design<b>15</b></a><a href="#video">Video<b>14</b></a><a href="#ai">AI video<b>11</b></a></nav>
+  </section>
+  <section class="blk" id="design">
+    <div class="meta mono"><span>Design</span><span>Packaging · Branding · Billboards · Social</span></div>
+    <div class="grid">
+      <a class="tile" href="projects/bitzella.html"><div class="im"><img src="assets/poster/bitzella.jpg" alt="Bitzella Chocolate Beans by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Bitzella Chocolate Beans</b><span class="mono">Packaging</span></div></a>
+      <a class="tile" href="projects/swizella.html"><div class="im"><img src="assets/poster/swizella.jpg" alt="Swizella Billboard by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Swizella Billboard</b><span class="mono">Billboard</span></div></a>
+      <a class="tile" href="projects/luckydice.html"><div class="im"><img src="assets/poster/luckydice.jpg" alt="Lucky Dice by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Lucky Dice</b><span class="mono">Brand Identity</span></div></a>
+      <a class="tile" href="projects/switzella.html"><div class="im"><img src="assets/poster/switzella.jpg" alt="Switzella Social Posts by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Switzella Social Posts</b><span class="mono">Social Media</span></div></a>
+      <a class="tile" href="projects/powergrip.html"><div class="im"><img src="assets/poster/powergrip.jpg" alt="Power Grip by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Power Grip</b><span class="mono">Brand Identity</span></div></a>
+      <a class="tile" href="projects/cafe.html"><div class="im"><img src="assets/poster/cafe.jpg" alt="Cafe Standees by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Cafe Standees</b><span class="mono">Print</span></div></a>
+      <a class="tile" href="projects/banjosa.html"><div class="im"><img src="assets/poster/banjosa.jpg" alt="Banjosa Naturals by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Banjosa Naturals</b><span class="mono">Logo &amp; Packaging</span></div></a>
+      <a class="tile" href="projects/cocodazzle.html"><div class="im"><img src="assets/poster/cocodazzle.jpg" alt="Coco Dazzle Billboard by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Coco Dazzle Billboard</b><span class="mono">Billboard</span></div></a>
+      <a class="tile" href="projects/ovotech.html"><div class="im"><img src="assets/poster/ovotech.jpg" alt="Ovotech Event Branding by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Ovotech Event Branding</b><span class="mono">Event Display</span></div></a>
+      <a class="tile" href="projects/callacar.html"><div class="im"><img src="assets/poster/callacar.jpg" alt="Call A Car Posters by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Call A Car Posters</b><span class="mono">Social Media</span></div></a>
+      <a class="tile" href="projects/iprime.html"><div class="im"><img src="assets/poster/iprime.jpg" alt="iPrime by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>iPrime</b><span class="mono">Logo Design</span></div></a>
+      <a class="tile" href="projects/thumbnails.html"><div class="im"><img src="assets/poster/thumbnails.jpg" alt="Instagram Thumbnails by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Instagram Thumbnails</b><span class="mono">Social Media</span></div></a>
+      <a class="tile" href="projects/artistichaul.html"><div class="im"><img src="assets/poster/artistichaul.jpg" alt="Artistic Haul by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>Artistic Haul</b><span class="mono">Logo &amp; Brand Identity</span></div></a>
+      <a class="tile" href="projects/voltfusion.html"><div class="im"><img src="assets/poster/voltfusion.jpg" alt="FastVolt VoltFusion by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>FastVolt VoltFusion</b><span class="mono">Packaging</span></div></a>
+      <a class="tile" href="projects/revzom.html"><div class="im"><img src="assets/poster/revzom.jpg" alt="REVZOM by Abdul Hadi" loading="lazy" decoding="async"></div><div class="cap"><b>REVZOM</b><span class="mono">Brand Identity</span></div></a>
+    </div>
+  </section>
+  <section class="blk" id="video" style="margin-top:72px">
+    <div class="meta mono"><span>Video</span><span>Ads · UGC · Fashion reels</span></div>
+    <div class="grid vgrid">
+      <button class="tile reel" data-v="assets/video/v1.mp4" aria-label="Play VoltFusion Octa — Product ad"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v1.jpg" data-src="assets/video/v1p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>VoltFusion Octa</b><span class="mono">Product ad</span></div></button>
+      <button class="tile reel" data-v="assets/video/v2.mp4" aria-label="Play VoltFusion Pro — Product ad"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v2.jpg" data-src="assets/video/v2p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>VoltFusion Pro</b><span class="mono">Product ad</span></div></button>
+      <button class="tile reel" data-v="assets/video/v3.mp4" aria-label="Play VoltFusion Pro — UGC review"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v3.jpg" data-src="assets/video/v3p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>VoltFusion Pro</b><span class="mono">UGC review</span></div></button>
+      <button class="tile reel" data-v="assets/video/v4.mp4" aria-label="Play FastVolt — UGC ad"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v4.jpg" data-src="assets/video/v4p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>FastVolt</b><span class="mono">UGC ad</span></div></button>
+      <button class="tile reel" data-v="assets/video/v5.mp4" aria-label="Play FastVolt Charger — Influencer video"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v5.jpg" data-src="assets/video/v5p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>FastVolt Charger</b><span class="mono">Influencer video</span></div></button>
+      <button class="tile reel" data-v="assets/video/v6.mp4" aria-label="Play Pillow Speaker — Creator review"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v6.jpg" data-src="assets/video/v6p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Pillow Speaker</b><span class="mono">Creator review</span></div></button>
+      <button class="tile reel" data-v="assets/video/v7.mp4" aria-label="Play FusionCloud — UGC ad"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v7.jpg" data-src="assets/video/v7p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>FusionCloud</b><span class="mono">UGC ad</span></div></button>
+      <button class="tile reel" data-v="assets/video/v8.mp4" aria-label="Play 3-in-1 Charger — UGC ad"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v8.jpg" data-src="assets/video/v8p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>3-in-1 Charger</b><span class="mono">UGC ad</span></div></button>
+      <button class="tile reel" data-v="assets/video/v9.mp4" aria-label="Play Elev8Active — Gym reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v9.jpg" data-src="assets/video/v9p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active</b><span class="mono">Gym reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v10.mp4" aria-label="Play Elev8Active — Collection reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v10.jpg" data-src="assets/video/v10p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active</b><span class="mono">Collection reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v11.mp4" aria-label="Play Elev8Active — Product reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v11.jpg" data-src="assets/video/v11p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active</b><span class="mono">Product reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v12.mp4" aria-label="Play Elev8Active — Lookbook reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v12.jpg" data-src="assets/video/v12p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active</b><span class="mono">Lookbook reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v13.mp4" aria-label="Play Elev8Active — Campaign reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v13.jpg" data-src="assets/video/v13p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active</b><span class="mono">Campaign reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v14.mp4" aria-label="Play ELEV8 Sunday Social — Event reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v14.jpg" data-src="assets/video/v14p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>ELEV8 Sunday Social</b><span class="mono">Event reel</span></div></button>
+    </div>
+  </section>
+  <section class="blk" id="ai" style="margin-top:72px">
+    <div class="meta mono"><span>AI video</span><span>Generated · Edited · Product</span></div>
+    <div class="grid vgrid">
+      <button class="tile reel" data-v="assets/video/v15.mp4" aria-label="Play Elev8Active — AI campaign"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v15.jpg" data-src="assets/video/v15p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active</b><span class="mono">AI campaign</span></div></button>
+      <button class="tile reel" data-v="assets/video/v16.mp4" aria-label="Play Elev8Active Tee — AI product reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v16.jpg" data-src="assets/video/v16p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active Tee</b><span class="mono">AI product reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v17.mp4" aria-label="Play Elev8Active Training Pants — AI product reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v17.jpg" data-src="assets/video/v17p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active Training Pants</b><span class="mono">AI product reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v18.mp4" aria-label="Play Elev8Active Sports Bra — AI product reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v18.jpg" data-src="assets/video/v18p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active Sports Bra</b><span class="mono">AI product reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v19.mp4" aria-label="Play Elev8Active Core Pants — AI product reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v19.jpg" data-src="assets/video/v19p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active Core Pants</b><span class="mono">AI product reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v20.mp4" aria-label="Play Elev8Active Origin Tee — AI product reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v20.jpg" data-src="assets/video/v20p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active Origin Tee</b><span class="mono">AI product reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v21.mp4" aria-label="Play Elev8Active Quarter-Zip — AI product reel"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v21.jpg" data-src="assets/video/v21p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>Elev8Active Quarter-Zip</b><span class="mono">AI product reel</span></div></button>
+      <button class="tile reel" data-v="assets/video/v22.mp4" aria-label="Play VoltFusion Octa — AI product ad"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v22.jpg" data-src="assets/video/v22p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>VoltFusion Octa</b><span class="mono">AI product ad</span></div></button>
+      <button class="tile reel" data-v="assets/video/v23.mp4" aria-label="Play VoltFusion Sleep Speaker — AI product ad"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v23.jpg" data-src="assets/video/v23p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>VoltFusion Sleep Speaker</b><span class="mono">AI product ad</span></div></button>
+      <button class="tile reel" data-v="assets/video/v24.mp4" aria-label="Play W&amp;O GaN Charger — AI product ad"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v24.jpg" data-src="assets/video/v24p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>W&amp;O GaN Charger</b><span class="mono">AI product ad</span></div></button>
+      <button class="tile reel" data-v="assets/video/v25.mp4" aria-label="Play FastVolt 3-in-1 Charger — AI product ad"><div class="im"><video muted loop playsinline preload="none" poster="assets/video/v25.jpg" data-src="assets/video/v25p.mp4"></video><span class="play" aria-hidden="true"></span></div><div class="cap"><b>FastVolt 3-in-1 Charger</b><span class="mono">AI product ad</span></div></button>
+    </div>
+  </section>
+</main>
+<footer class="foot mono"><span>© 2026 Abdul Hadi · Karachi, Pakistan</span><span class="flinks"><a href="https://wa.me/923422415292?text=Hi%20Abdul%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18.5V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H8.5z"/><circle cx="9" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="10.5" r=".9" fill="currentColor" stroke="none"/></svg></span>WhatsApp</a><a href="mailto:ah3090066@gmail.com?subject=Project%20enquiry"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg></span>Email</a><a href="https://www.linkedin.com/in/abdul-hadi-41a5092ab" target="_blank" rel="noopener"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10.5" r="2"/><path d="M6 16c.5-1.7 1.6-2.6 3-2.6s2.5.9 3 2.6M14.5 10h3.5M14.5 13.5h3.5"/></svg></span>LinkedIn</a><a href="https://www.behance.net/zenithdesign09" target="_blank" rel="noopener"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><path d="M16.5 13.5v6M13.5 16.5h6"/></svg></span>Behance</a></span></footer>
+<div class="lb" id="lb" hidden><button class="lbx" aria-label="Close">×</button><video id="lbv" controls playsinline></video></div>
+<script>
+{
+  const reels = [...document.querySelectorAll('.reel')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target.querySelector('video');
+    if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); e.target.classList.add('on'); }
+    else { v.pause(); e.target.classList.remove('on'); }
+  }), {rootMargin: '100px'});
+  reels.forEach(r => io.observe(r));
+  const lb = document.getElementById('lb'), lbv = document.getElementById('lbv');
+  const close = () => { lbv.pause(); lbv.removeAttribute('src'); lbv.load(); lb.hidden = true; };
+  reels.forEach(r => r.addEventListener('click', () => { lbv.src = r.dataset.v; lb.hidden = false; lbv.play().catch(() => {}); }));
+  lb.addEventListener('click', e => { if (e.target !== lbv) close(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) close(); });
+}
+</script>
+<a class="wafab" href="https://wa.me/923422415292?text=Hi%20Abdul%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Message Abdul Hadi on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18.5V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H8.5z"/><circle cx="9" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="10.5" r=".9" fill="currentColor" stroke="none"/></svg><span>Chat on WhatsApp</span></a>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Abdul Hadi</title>
+<meta name="description" content="Contact Abdul Hadi, graphic designer and video editor in Karachi, for packaging, branding, social and video projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0b;--ink:#f4f1ea;--mid:#8d8b86;--line:rgba(244,241,234,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);scroll-behavior:smooth}
+body{font-family:'Inter Tight',system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.mono{font:400 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;padding:22px 32px;background:rgba(10,10,11,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:600;letter-spacing:.09em;text-decoration:none}
+.logo svg{width:22px;height:18px;fill:var(--ink)}
+.back{margin-left:auto;text-decoration:none;color:var(--mid)}
+.back:hover{color:var(--ink)}
+.pill{display:flex;align-items:center;gap:9px;height:32px;padding:0 15px;border:1px solid rgba(244,241,234,.55);border-radius:99px;text-decoration:none;font-size:12px;font-weight:500;letter-spacing:.06em;transition:background .2s,color .2s}
+.pill:hover{background:var(--ink);color:var(--bg)}
+.pill i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.head{max-width:1440px;margin:0 auto;padding:88px 32px 40px}
+.meta{display:flex;justify-content:space-between;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.meta span+span{color:var(--mid)}
+h1{font-weight:400;font-size:clamp(48px,8vw,120px);line-height:.95;letter-spacing:-.055em;margin-top:48px;text-wrap:balance}
+.facts{display:flex;flex-wrap:wrap;gap:48px;margin-top:40px}
+.facts div{display:grid;gap:6px}.facts dt{color:var(--mid)}.facts dd{font-size:18px;letter-spacing:-.01em}
+.next{display:block;max-width:1440px;margin:140px auto 0;padding:0 32px;text-decoration:none}
+.next .row{display:grid;grid-template-columns:1fr minmax(0,420px);gap:40px;align-items:end;padding-top:20px;border-top:1px solid var(--line)}
+.next b{display:block;font-weight:400;font-size:clamp(40px,6vw,96px);line-height:.95;letter-spacing:-.055em;margin-top:24px;transition:color .25s}
+.next:hover b{color:#ff5a1f}
+.next img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.next:hover img{transform:scale(1.02)}
+.foot{max-width:1440px;margin:120px auto 0;padding:20px 32px 32px;display:flex;justify-content:space-between;gap:12px;color:var(--mid);border-top:1px solid var(--line)}
+.foot a{text-decoration:none;color:var(--ink)}
+@media (max-width:809px){.top{padding:16px 18px}.back{display:none}.head{padding:72px 18px 36px}.gallery,.next{padding:0 18px}.gallery{gap:8px}.next{margin-top:96px}.next .row{grid-template-columns:1fr}.foot{margin:80px 18px 0;padding:20px 0 24px;flex-direction:column}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.gallery img{opacity:1;transform:none}}
+
+.tabs{display:flex;gap:10px;margin-top:40px;flex-wrap:wrap}
+.tabs a{text-decoration:none;padding:11px 18px;border:1px solid rgba(244,241,234,.35);border-radius:99px;transition:background .2s,color .2s}
+.tabs a:hover{background:var(--ink);color:var(--bg)}
+.tabs b{font-weight:400;color:var(--mid);margin-left:8px}
+.blk{max-width:1600px;margin:0 auto;padding:40px 32px 0;scroll-margin-top:80px}
+.blk>.meta{margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.vgrid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.tile{display:block;text-decoration:none;color:inherit}
+.tile .im{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#141415}
+.tile img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.04)}
+.tile .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 2px 0}
+.tile .cap b{font-weight:400;font-size:19px;letter-spacing:-.02em;transition:color .2s}
+.tile:hover .cap b{color:#ff5a1f}
+.tile .cap span{color:var(--mid);white-space:nowrap}
+.reel{display:block;width:100%;border:0;padding:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.reel .im{aspect-ratio:9/16}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(10,10,11,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(244,241,234,.35);transition:opacity .3s}
+.play:before{content:"";position:absolute;left:23px;top:18px;border-left:15px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.reel.on .play{opacity:0}.reel:hover .play{opacity:1}
+.lb{position:fixed;inset:0;z-index:99;display:grid;place-items:center;background:rgba(5,5,6,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.lb[hidden]{display:none}
+.lb video{height:min(88vh,900px);max-width:92vw;aspect-ratio:9/16;border-radius:16px;background:#000}
+.lbx{position:absolute;top:18px;right:22px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(244,241,234,.35);background:none;color:var(--ink);font-size:28px;line-height:1;cursor:pointer}
+@media (max-width:809px){.blk{padding:32px 18px 0}.grid{grid-template-columns:1fr 1fr;gap:12px}.tile .cap{flex-direction:column;gap:4px}.tile .cap b{font-size:15px}}
+
+/* ---------- contact: floating WhatsApp + footer links ---------- */
+.wafab{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;align-items:center;gap:10px;height:56px;padding:0 16px 0 14px;border-radius:99px;background:#25D366;color:#06140b;text-decoration:none;font:500 14px 'Inter Tight',system-ui,sans-serif;box-shadow:0 12px 30px rgba(0,0,0,.45);transition:transform .25s,box-shadow .25s}
+.wafab svg{width:28px;height:28px;flex:none}
+.wafab:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(0,0,0,.55)}
+@media (max-width:760px){.wafab{width:56px;padding:0;justify-content:center}.wafab span{display:none}}
+.flinks{display:flex;gap:22px;flex-wrap:wrap}
+.flinks a{color:inherit;text-decoration:none;transition:color .2s}.flinks a:hover{color:var(--ink)}
+.foot{padding-bottom:84px}
+
+/* ---------- contact icons: dark glass tiles, orange on hover ---------- */
+.cic{display:inline-grid;place-items:center;flex:none;width:44px;height:44px;border-radius:13px;color:var(--ink);background:linear-gradient(160deg,#232325,#111112);border:1px solid rgba(244,241,234,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 8px 18px rgba(0,0,0,.45);transition:color .25s,border-color .25s,background .25s,transform .25s}
+.cic svg{width:22px;height:22px}
+a:hover>.cic{color:#ff5a1f;border-color:rgba(255,90,31,.55);background:linear-gradient(160deg,#2a1a14,#120d0b);transform:translateY(-2px) rotate(-4deg)}
+.fic{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;color:var(--mid);border:1px solid rgba(244,241,234,.14);background:#141415;transition:color .2s,border-color .2s}
+.fic svg{width:16px;height:16px}
+.flinks a{display:inline-flex;align-items:center;gap:8px}
+.flinks a:hover .fic{color:#ff5a1f;border-color:rgba(255,90,31,.5)}
+.wafab{background:#f4f1ea;color:#0b0b0c}.wafab:hover{background:#ff5a1f;color:#0b0b0c}
+
+.chead{max-width:1440px;margin:0 auto;padding:88px 32px 24px}
+.chead h1{font-weight:400;font-size:clamp(56px,10vw,170px);line-height:.92;letter-spacing:-.06em;margin:28px 0 28px}
+.chead h1 span{color:var(--mid)}
+.chead .lead{max-width:34em;font-size:clamp(17px,1.4vw,21px);line-height:1.5;color:#cfcbc3}
+.status{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.status span{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--line);border-radius:99px}
+.status i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18)}
+.wrapc{max-width:1440px;margin:0 auto;padding:0 32px}
+.clist{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:48px}
+.clist a{display:grid;grid-template-columns:44px 96px 1fr auto;align-items:baseline;gap:16px;padding:24px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;transition:color .2s}
+.clist a{align-items:center}
+.clist a:nth-child(odd){padding-right:28px}.clist a:nth-child(even){padding-left:28px;border-left:1px solid var(--line)}
+.clist span.mono{color:var(--mid)}.clist b{font-weight:400;font-size:clamp(18px,1.7vw,26px);letter-spacing:-.02em}
+.clist i{font-style:normal;color:var(--mid);transition:transform .25s,color .25s}
+.clist a:hover{color:#ff5a1f}.clist a:hover i{color:#ff5a1f;transform:translate(3px,-3px)}
+.formsec{display:grid;grid-template-columns:5fr 7fr;gap:64px;padding:110px 0 40px}
+.formsec h2{font-weight:400;font-size:clamp(36px,4.4vw,72px);line-height:.98;letter-spacing:-.05em}
+.formsec h2 span{color:var(--mid)}
+.formsec .side p{margin-top:22px;color:#cfcbc3;line-height:1.55;max-width:26em}
+form{display:grid;gap:30px}
+.fl{display:grid;gap:12px}
+.fl>label,.fl>.lab{color:var(--mid)}
+input,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:400 clamp(18px,1.6vw,24px)/1.4 'Inter Tight',sans-serif;padding:10px 0 14px;outline:none;transition:border-color .2s;border-radius:0}
+textarea{resize:vertical;min-height:110px}
+input::placeholder,textarea::placeholder{color:#55534f}
+input:focus,textarea:focus{border-color:#ff5a1f}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:11px 16px;border:1px solid var(--line);border-radius:99px;font-size:15px;transition:background .2s,color .2s,border-color .2s}
+.chips label:hover span{border-color:rgba(244,241,234,.45)}
+.chips input:checked+span{background:var(--ink);color:#0b0b0c;border-color:var(--ink)}
+.chips input:focus-visible+span{outline:2px solid #ff5a1f;outline-offset:2px}
+.sends{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.sends button{display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 24px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:#0b0b0c;font:500 15px 'Inter Tight',sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.sends button.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+.sends button:hover{background:#ff5a1f;border-color:#ff5a1f;color:#0b0b0c}
+.sends svg{width:20px;height:20px}
+.note{color:var(--mid);font-size:14px}
+.err{color:#ff8a65;font-size:14px;min-height:1em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin-top:80px}
+.steps div{padding:28px 28px 28px 0;border-right:1px solid var(--line)}
+.steps div+div{padding-left:28px}.steps div:last-child{border-right:0}
+.steps b{display:block;font-weight:400;font-size:22px;letter-spacing:-.02em;margin:14px 0 10px}
+.steps p{color:#aeaaa3;line-height:1.5}
+@media (max-width:809px){.chead{padding:64px 18px 16px}.wrapc{padding:0 18px}.clist{grid-template-columns:1fr}.clist a:nth-child(n){padding:20px 0;border-left:0}.clist a{grid-template-columns:40px 76px 1fr auto}.clist b{font-size:16px}
+.formsec{grid-template-columns:1fr;gap:36px;padding-top:80px}.steps{grid-template-columns:1fr}.steps div,.steps div+div{padding:22px 0;border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html"><svg viewBox="0 0 22 18" aria-hidden="true"><path d="M11 0l11 18h-6.2L11 9.6 6.2 18H0z"/></svg>ABDUL HADI</a>
+  <a class="back mono" href="index.html">← Home</a>
+  <a class="pill" href="#form"><i></i>START A PROJECT</a>
+</header>
+<main>
+  <section class="chead">
+    <div class="meta mono"><span>Contact</span><span>Karachi · <span id="clock">PKT</span></span></div>
+    <h1>Let’s make<br><span>something good.</span></h1>
+    <p class="lead">Packaging, brand identity, social creatives and video, for brands in Pakistan, the UAE and anywhere remote. Tell me about your project and I’ll reply within a day.</p>
+    <div class="status mono"><span><i></i>Available for freelance</span><span>Open to full-time roles</span><span>Replies in under 24h</span></div>
+  </section>
+  <section class="wrapc">
+    <div class="clist">
+      <a href="https://wa.me/923422415292?text=Hi%20Abdul%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><span class="cic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18.5V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H8.5z"/><circle cx="9" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="10.5" r=".9" fill="currentColor" stroke="none"/></svg></span><span class="mono">WhatsApp</span><b>+92 342 2415292</b><i>↗</i></a>
+      <a href="mailto:ah3090066@gmail.com?subject=Project%20enquiry"><span class="cic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg></span><span class="mono">Email</span><b>ah3090066@gmail.com</b><i>↗</i></a>
+      <a href="https://www.linkedin.com/in/abdul-hadi-41a5092ab" target="_blank" rel="noopener"><span class="cic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10.5" r="2"/><path d="M6 16c.5-1.7 1.6-2.6 3-2.6s2.5.9 3 2.6M14.5 10h3.5M14.5 13.5h3.5"/></svg></span><span class="mono">LinkedIn</span><b>Abdul Hadi</b><i>↗</i></a>
+      <a href="https://www.behance.net/zenithdesign09" target="_blank" rel="noopener"><span class="cic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><path d="M16.5 13.5v6M13.5 16.5h6"/></svg></span><span class="mono">Behance</span><b>zenithdesign09</b><i>↗</i></a>
+    </div>
+    <section class="formsec" id="form">
+      <div class="side">
+        <p class="mono" style="color:var(--mid);margin:0 0 18px">Start a project</p>
+        <h2>Tell me what<br><span>you need.</span></h2>
+        <p>Fill this in and send it straight to my WhatsApp or email. Nothing is stored on this site, the message opens in your own app, ready to send.</p>
+      </div>
+      <form id="pf" novalidate>
+        <div class="fl"><label class="mono" for="fn">Your name</label><input id="fn" name="name" autocomplete="name" placeholder="Ayesha Khan" required></div>
+        <div class="fl"><label class="mono" for="fb">Brand or company</label><input id="fb" name="brand" autocomplete="organization" placeholder="Optional"></div>
+        <div class="fl"><span class="lab mono">What do you need?</span>
+          <div class="chips" role="group" aria-label="Services">
+            <label><input type="checkbox" name="svc" value="Packaging"><span>Packaging</span></label>
+            <label><input type="checkbox" name="svc" value="Logo & branding"><span>Logo & branding</span></label>
+            <label><input type="checkbox" name="svc" value="Social media posts"><span>Social media posts</span></label>
+            <label><input type="checkbox" name="svc" value="Billboards & print"><span>Billboards & print</span></label>
+            <label><input type="checkbox" name="svc" value="Video editing"><span>Video editing</span></label>
+            <label><input type="checkbox" name="svc" value="AI video"><span>AI video</span></label>
+            <label><input type="checkbox" name="svc" value="Website design"><span>Website design</span></label>
+          </div></div>
+        <div class="fl"><span class="lab mono">Budget</span>
+          <div class="chips" role="radiogroup" aria-label="Budget">
+            <label><input type="radio" name="budget" value="Under PKR 25k"><span>Under PKR 25k</span></label>
+            <label><input type="radio" name="budget" value="PKR 25k – 75k"><span>PKR 25k – 75k</span></label>
+            <label><input type="radio" name="budget" value="PKR 75k+"><span>PKR 75k+</span></label>
+            <label><input type="radio" name="budget" value="Let’s discuss"><span>Let’s discuss</span></label>
+          </div></div>
+        <div class="fl"><label class="mono" for="fm">About the project</label><textarea id="fm" name="msg" placeholder="What are we making, and by when?" required></textarea></div>
+        <p class="err" id="ferr" role="alert"></p>
+        <div class="sends">
+          <button type="submit" data-via="wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18.5V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H8.5z"/></svg>Send on WhatsApp</button>
+          <button type="submit" class="alt" data-via="mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>Send by email</button>
+        </div>
+      </form>
+    </section>
+    <div class="steps">
+      <div><span class="mono" style="color:var(--mid)">01</span><b>You send the brief</b><p>A few lines on the brand, what you need and your deadline.</p></div>
+      <div><span class="mono" style="color:var(--mid)">02</span><b>I reply with a plan</b><p>Scope, timeline and price within a day, and any questions I have.</p></div>
+      <div><span class="mono" style="color:var(--mid)">03</span><b>We make it</b><p>First concepts, two rounds of changes, then print-ready or upload-ready files.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="foot mono"><span>© 2026 Abdul Hadi · Karachi, Pakistan</span><span class="flinks"><a href="https://wa.me/923422415292?text=Hi%20Abdul%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18.5V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H8.5z"/><circle cx="9" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="10.5" r=".9" fill="currentColor" stroke="none"/></svg></span>WhatsApp</a><a href="mailto:ah3090066@gmail.com?subject=Project%20enquiry"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg></span>Email</a><a href="https://www.linkedin.com/in/abdul-hadi-41a5092ab" target="_blank" rel="noopener"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10.5" r="2"/><path d="M6 16c.5-1.7 1.6-2.6 3-2.6s2.5.9 3 2.6M14.5 10h3.5M14.5 13.5h3.5"/></svg></span>LinkedIn</a><a href="https://www.behance.net/zenithdesign09" target="_blank" rel="noopener"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><path d="M16.5 13.5v6M13.5 16.5h6"/></svg></span>Behance</a></span></footer>
+<a class="wafab" href="https://wa.me/923422415292?text=Hi%20Abdul%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Message Abdul Hadi on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18.5V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H8.5z"/><circle cx="9" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="10.5" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="10.5" r=".9" fill="currentColor" stroke="none"/></svg><span>Chat on WhatsApp</span></a>
+<script>
+{
+  const clock = document.getElementById('clock');
+  const tick = () => { clock.textContent = new Date().toLocaleTimeString('en-GB', {hour:'2-digit', minute:'2-digit', timeZone:'Asia/Karachi'}) + ' PKT'; };
+  tick(); setInterval(tick, 30000);
+  const f = document.getElementById('pf'), err = document.getElementById('ferr');
+  let via = 'wa';
+  f.querySelectorAll('button[data-via]').forEach(b => b.addEventListener('click', () => { via = b.dataset.via; }));
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(f), name = (d.get('name') || '').trim(), msg = (d.get('msg') || '').trim();
+    if (!name || !msg) { err.textContent = 'Please add your name and a few words about the project.'; (name ? f.msg : f.name).focus(); return; }
+    err.textContent = '';
+    const lines = [`Hi Abdul, I'm ${name}${d.get('brand') ? ' from ' + d.get('brand').trim() : ''}.`];
+    const svc = d.getAll('svc'); if (svc.length) lines.push('Looking for: ' + svc.join(', '));
+    if (d.get('budget')) lines.push('Budget: ' + d.get('budget'));
+    lines.push('', msg);
+    const text = lines.join('\n');
+    const url = via === 'wa' ? 'https://wa.me/923422415292?text=' + encodeURIComponent(text)
+      : 'mailto:ah3090066@gmail.com?subject=' + encodeURIComponent('Project enquiry from ' + name) + '&body=' + encodeURIComponent(text);
+    window.open(url, via === 'wa' ? '_blank' : '_self');
+  });
+}
+</script>
+</body>
+</html>
